@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.input-section {
+  margin-bottom: 20px;
+}
+
+input[type="text"], select {
+  padding: 10px;
+  font-size: 16px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style-type: none;
+  padding: 0;
+  max-width: 500px;
+  margin: auto;
+  text-align: left;
+}
+
+.task-item {
+  background: #fff;
+  padding: 15px;
+  margin: 10px 0;
+  border-left: 10px solid;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.priority-1 { border-color: #e53935; }
+.priority-2 { border-color: #fb8c00; }
+.priority-3 { border-color: #fdd835; }
+.priority-4 { border-color: #43a047; }
+.priority-5 { border-color: #1e88e5; }
